@@ -1,0 +1,45 @@
+ۋىدىيو ئۇستىسى - ÇEVRİMDIŞI ANDROID UYGULAMASI (APK) PROJESİ
+
+Bu klasör APK değil, APK'yı üreten projedir. Uygulamanın tüm dosyaları
+APK'nın İÇİNE girer; site açmaya gerek yoktur. APK'yı bilgisayarınızda
+Android Studio kurmadan, GitHub'ın ücretsiz derleme hizmetiyle üreteceksiniz.
+
+DÜRÜST NOT: Bu projeyi burada derleyemedim (Android araçları ve internet
+yoktu). Derleme ve telefondaki çalışma HİÇ denenmedi. Derleme hata verirse
+GitHub'daki Actions ekranının görüntüsünü bana gönderin, düzeltirim.
+
+ADIMLAR (bilgisayardan, github.com)
+1. Yeni depo açın: + > New repository. Ad: video-ustisi-apk.
+   Public veya Private olabilir (derleme için ikisi de çalışır).
+   Create repository.
+2. "uploading an existing file" bağlantısına tıklayın.
+3. Zip'i açın. "vidstudio" klasörünün İÇİNDEKİ şunları sürükleyin:
+   app (klasör), build.gradle, settings.gradle, gradle.properties
+   (.github klasörü gizli olduğu için yüklenmeyebilir; aşağıda elle yapacağız.)
+   Commit changes.
+4. Depoda Add file > Create new file. Dosya adı kutusuna aynen şunu yazın:
+      .github/workflows/build.yml
+   İçine zip'teki build-yml-kopya.txt dosyasının TÜM içeriğini yapıştırın.
+   Commit changes.
+5. Üstteki "Actions" sekmesine girin. "APK olustur" çalışmaya başlar
+   (çalışmazsa soldan seçip "Run workflow" düğmesine basın).
+   İlk derleme 5-10 dakika sürebilir. Yeşil tik = başarılı.
+   (İzin sorarsa "I understand my workflows, go ahead and enable them".)
+6. Çalışmaya tıklayın. Sayfanın altında "Artifacts" bölümünde
+   "video-ustisi-apk" görünür. İndirin (zip), açın: app-debug.apk içinde.
+7. APK'yı telefona aktarın (USB, Drive, Telegram). Dosyaya dokunun,
+   gerekirse "bu kaynaktan yüklemeye izin ver" deyin, Yükle > Aç.
+   Tablet için aynı APK kullanılır.
+
+NOTLAR
+- APK "debug" imzalıdır: kendi cihazlarınıza kurmak için uygundur.
+  Google Play'e koymak için ayrı bir imzalı sürüm gerekir.
+- Uygulama sitesiz çalışır. MP3 kütüphanesi derleme sırasında APK'ya konur.
+- Yazı tipleri internetten geliyordu; çevrimdışıyken telefonun kendi
+  Arapça yazı tipi kullanılır, görünüm biraz farklı olabilir.
+- Dışa aktarılan dosyalar telefonun Downloads (İndirilenler) klasörüne kaydolur.
+- Vokal ayırma yapay zekâ sitesi seçeneği internet ister.
+- Geri tuşu: önce ana ekrana döner, ana ekrandayken uygulamadan çıkar.
+- Video işlemleri gerçek zamanlıdır; işlem sırasında ekran açık kalır.
+- Google'ın geliştirici doğrulaması 2027'den itibaren dünyada
+  doğrulanmamış APK kurulumunu zorlaştırabilir (ek adım/bekleme).
